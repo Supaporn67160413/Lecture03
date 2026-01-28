@@ -1,0 +1,82 @@
+* {
+  margin: 10px;
+  padding: 10px;
+  box-sizing: border-box;
+}
+
+p {
+  color: blue;
+  font-size: 16px;
+}
+
+h1 {
+  font-size: 32px;
+  color: #333;
+}
+
+.intro {
+  background-color: yellow;
+  color: black;
+  padding: 10px;
+  border-radius: 5px;
+}
+
+.highlight {
+  background-color: red;
+  color: white;
+}
+
+#main-title {
+  color: red;
+  text-align: center;
+  font-size: 40px;
+}
+
+input[type="text"] {
+  border: 1px solid blue;
+  padding: 5px;
+}
+
+a[target="_blank"] {
+  color: green;
+  text-decoration: underline;
+}
+
+input[disabled] {
+  background-color: #ccc;
+  cursor: not-allowed;
+}
+
+/* เมื่อเอาเมาส์ไปชี้ */
+button:hover {
+  background-color: #ccc;
+  cursor: pointer;
+  text-decoration: underline;
+}
+
+/* เมื่อปุ่มถูกกด */
+button:active {
+  transform: scale(0.95s);
+  background-color: darkblue;
+}
+
+/* เมื่อถูกกดอยู่ */
+input:focus {
+  outline: 2px solid blue; /*เส้นกรอบใหญ่ขึ้น*/
+  border-color: blue;
+}
+
+/* เมื่อลิงก์ถูกกดไปแล้ว */
+a:visited {
+  color: purple;
+}
+
+/* item แรก */
+li:first-child {
+  margin-top: 0px;
+}
+
+/* item สุดท้าย */
+li:last-child {
+  margin-bottom: 0px;
+}

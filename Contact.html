@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="th" dir="ltr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initail-scale=1.0" />
+    <title>CSS Selectors</title>
+    <link rel="stylesheet" href="selector.css" />
+  </head>
+  <body>
+    <h1>CSS Selectors</h1>
+    <p>
+      Selectors ใช้เพื่อเลือก HTML Element ที่ต้องการจะจัดรูปแบบ
+      มีหลายประเภทให้เลือกตามความหมาย
+    </p>
+    <h2>1. Universal Selectors (*)</h2>
+    <p>เลือกทุก Element ในหน้า มักใช้หลักการ reset margin และ padding</p>
+
+    <h2>2. Elsement Selector</h2>
+    <p>เลือก Element โดยใช้ชื่อแท็ก HTML เช่น p,div,h1</p>
+
+    <h2>3. Class Selector</h2>
+    <p>เลือก Element ที่มี class attribute ที่ตรงกัน (สามารถใช้ได้หลายครั้ง)</p>
+
+    <p class="intro">นี่คือ intro</p>
+    <p class="intro highlight">นี้คือ intro ที่ highlight</p>
+
+    <h2>4. ID Selector (#)</h2>
+    <p>
+      เลือก Element ที่มี ID attribute ที่ตรงกัน (ควรใช้เพียงครั้งเดียวต่อหน้า)
+    </p>
+
+    <h4 id="main-title">ชื่อเพจหลัก สมมติเป็น H1</h4>
+
+    <h2>5. Attribute Selector ([])</h2>
+    <p>เลือก Element ตามค่าของ attribute</p>
+
+    <label for="name">ชื่อ: </label>
+    <input type="text" class="name" id="name" required /><br />
+
+    <label for="age">อายุ: </label>
+    <input type="number" class="age" id="age" disabled /><br />
+
+    <a href="https://www.informatics.buu.ac.th/2020/" target="_blank"
+      >คณะวิทยาการสารสนเทศ</a
+    >
+
+    <h2>6. Pseudo-class Selector (:)</h2>
+    <p>เลือก Element ในสถานะเฉพาะ เช่น hover, focus, active:</p>
+    <button>อย่ากด! อันตราย</button>
+
+    <h2>Selector Priority (Specificity):</h2>
+    <p>Selector ที่เฉพาะเจาะจงมากขึ้นจะมี priority สูงกว่า</p>
+    <ul>
+      <li>Universal - ต่ำสุด</li>
+      <li>Element selector</li>
+      <li>Class selector</li>
+      <li>ID selector</li>
+      <li>Inline style - สูงที่สุด</li>
+    </ul>
+  </body>
+</html>

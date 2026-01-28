@@ -1,0 +1,190 @@
+<!doctype html>
+<html lang="th" dir="ltr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initail-scale=1.0" />
+    <title>Lectrue 2</title>
+    <!-- Internal CSS -->
+    <style>
+      .text {
+        color: red;
+        font-size: 18px;
+        line-height: 1.6;
+      }
+
+      .button {
+        background-color: blue;
+        color: white;
+        padding: 10px 20px; /*แนวตั้ง * แนวนอน*/
+      }
+    </style>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <h1>CSS - Cascading Style Sheets</h1>
+    <p>
+      CSS (Cascading Style Sheets) เป็นภาษาที่ใช้สำหรับจัดรูปแบบและออกแบบเว็บเพจ
+      CSS ทำให้เราสามารถควบคุมสี, ขนาด, spacing, positiooning และ animation ได้
+      รวมกับ HTML (โครงสร้าง) และ JavaScript (interactivity)
+      ทำให้เว็บไซต์สมบูรณ์
+    </p>
+
+    <h2>วิธีใช้ CSS</h2>
+    <p>
+      มี 3 วิธีการเขียน CSS แต่ล่ะวิธีมีข้อดีและข้อเสีย
+      ลองเรียนรู้ความแตกต่างกัน
+    </p>
+    <h3>1. Inline CSS</h3>
+    <p>เขียน CSS โดยตรงแท็ก HTML ผ่านทาง <b>style</b> attribute:</p>
+    <p style="color: red; font-size: 18px">ข้อความสีแดง</p>
+    <button style="background-color: blue; color: white; padding: 10px 20px">
+      ปุ่มสีน้ำเงิน
+    </button>
+    <p><strong>ข้อเสีย:</strong></p>
+    <ul>
+      <li>ยากต่อการบำรุงรักษา - ต้องแก้ไขทีละ Element</li>
+      <li>ไม่สามารถ reuse ได้ - ต้องเขียนซ้ำทุกครั้ง</li>
+      <li>ไม่สามารถใช้ advanced features เช่น media queries</li>
+      <li>ทำให้ HTML ยากต่อการอ่าน</li>
+    </ul>
+    <p><strong>ข้อดี: </strong></p>
+    <ul>
+      <li>ต้องการเปลี่ยนรูปแบบเพียงครั้งเดียว</li>
+      <li>ทดลอง style ในการพัฒนา</li>
+      <li>ใช้เป็นการชั่วคราว</li>
+    </ul>
+
+    <h3>Internal CSS</h3>
+    <p>
+      เขียน CSS ในแท็ก <strong>style</strong> ภายใน <strong>head</strong> ของ
+      HTML :
+    </p>
+    <p class="text">ข้อความสีแดง</p>
+    <button class="button">ปุ่มสีน้ำเงิน</button>
+    <p><strong>ข้อดี: </strong></p>
+    <ul>
+      <li>CSS จะเป็นเอกสารเดียว</li>
+      <li>สามารถจัด seletor ได้ดีกว่า Inline</li>
+      <li>สามารถใช้ advanced features ได้</li>
+    </ul>
+    <p><strong>ข้อเสีย: </strong></p>
+    <ul>
+      <li>ไม่สามารถแชร์ CSS ระหว่างไฟล์ได้</li>
+      <li>ทำให้ไฟล์ HTML โตขึ้น ซึ่งส่งผลต่อความเร็วในการโหลด</li>
+    </ul>
+
+    <h3>External CSS (อาจารย์แนะนำ)</h3>
+    <p>เขียน CSS ในไฟล์แยกต่างหาก และนำเข้าไปในแท็ก <strong>head</strong></p>
+    <p class="Ex-p">ข้อความสีแดง</p>
+    <button class="Ex-button">ปุ่มสีน้ำเงิน</button>
+    <p><strong>ข้อดี (แนะนำวิธีนี้สำหรับ Production)</strong></p>
+    <ul>
+      <li>ทำให้ HTML สะอาด และง่ายต่อการอ่าน</li>
+      <li>สามารถแชร์ CSS ระหว่างไฟล์ได้</li>
+      <li>ปรับปรุง Performance - Browser สามารถแคชไฟล์ CSS ได้</li>
+      <li>ง่ายต่อการบำรุงรักษา - แก้ไขในที่เดียว ใช้ทั่วไฟล์</li>
+      <li>สามารถจัดระเบียบ code ได้ดี</li>
+      <li>หลีกเลี่ยง Selector Conflicts ด้วยการใช้ Namespace หรือ SMACSS</li>
+    </ul>
+
+    <h2>CSS Selectors</h2>
+    <a href="Contact.html" target="_blank">ไปยังหน้า CSS Selectors</a>
+
+    <h2>CSS Properties</h2>
+    <p>
+      CSS Properties คือคุณสมบัติที่ใช้กำหนดรูปแบบการแสดงผลของ Element เช่น สี,
+      ขนาด, ตำแหน่ง
+    </p>
+    <h3>Syntax</h3>
+    <p>โครงสร้างพื้นฐานของการเขียน CSS</p>
+    <code
+      >selector { <br />property: value;<br />
+      property: value;<br />
+      }
+    </code>
+
+    <h3>Commonly Used Properties</h3>
+    <ul>
+      <li><strong>width / hright</strong> - กำหนดความกว้างและความสูง</li>
+      <li><strong>margin / padding</strong> - ระยะห่างด้านนอก/ด้านใน</li>
+      <li><strong>color</strong> - สีตัวอักษร</li>
+      <li><strong>background-color</strong> - สีพื้นหลัง</li>
+      <li><strong>border</strong> - กรอบ</li>
+      <li><strong>font-size / font-family</strong> - ขนาดและชนิดของตัวอักษร</li>
+      <li><strong>text-align</strong> - จัดแนวข้อความ</li>
+      <li><strong>display</strong> - ลักษณะการแสดงผล</li>
+    </ul>
+
+    <h2>CSS Units</h2>
+    <p>
+      CSS Units เป็นหน่วยวัดที่ใช้ในการกำหนดขนาด, ระยะห่าง และค่าต่างๆ ใน CSS
+      มีความเข้าใจหน่วยวัดนี้มีความสำคัญต่อการออกแบบ reponsive design
+    </p>
+
+    <h3>ประเภทของ CSS Units</h3>
+    <p>CSS Units แบ่งออกเป็น 3 กลุ่มหลัก:</p>
+    <ul>
+      <li><strong>Absolute Units</strong> - ขนาดคงที่ไม่เปลี่ยนแปลง</li>
+      <li><strong>Relative Units</strong> - ขนาดสัมพันธ์กับค่าต่างๆ</li>
+      <li>
+        <strong>viewport Units</strong> - ขนาดสัมพันธ์กับขนาด browser window
+      </li>
+    </ul>
+
+    <h3>1. Absolute Units (หน่วยสัมบูรณ์)</h3>
+    <p>หน่วยที่มีขนาดคงที่ไม่เปลี่ยนแปลง ไม่ recommended สำหรับ responsive</p>
+    <table border="1">
+      <thead>
+        <tr>
+          <th>Unit</th>
+          <th>คำอธิบาย</th>
+          <th>ตัวอย่าง</th>
+          <th>Use Case</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>px (pixels)</td>
+          <td>พิกเซล (หน่วยย่อยของหน้าจอ)</td>
+          <td>width: 300px;</td>
+          <td>กำหนดขนาดที่แน่นอน, borders, บางที่เท่านั้น</td>
+        </tr>
+        <tr>
+          <td>cm (centimeters)</td>
+          <td>เซนติเมตร (ใช้ยาก)</td>
+          <td>width: 10cm;</td>
+          <td>บ่อยครั้งมากจาก media ออกแบบสำหรับการพิมพ์</td>
+        </tr>
+        <tr>
+          <td>mm (millimeters)</td>
+          <td>มิลลิเมตร</td>
+          <td>width: 100mm;</td>
+          <td>ใช้สำหรับการพิมพ์</td>
+        </tr>
+        <tr>
+          <td>in (inches)</td>
+          <td>นิ้ว</td>
+          <td>width: 2in;</td>
+          <td>ใช้สำหรับการพิมพ์</td>
+        </tr>
+        <tr>
+          <td>pt (points)</td>
+          <td>จุด (1pt = 1/72 นิ้ว)</td>
+          <td>font-size: 12pt;</td>
+          <td>สำหรับการพิมพ์ documents</td>
+        </tr>
+      </tbody>
+    </table>
+    <br />
+    <strong>Absolute Units และ Responsive Design:</strong>
+    <p>
+      ไม่ควรใช้ absolute units สำหรับขนาด layout ที่ต้อง responsive เนื่องจาก:
+    </p>
+    <ul>
+      <li>ไม่สามารถเปลี่ยนแปลงขนาด browser หรือ device</li>
+      <li>ทำให้เว็บไซต์ดูแปลกๆ บนมือถือ</li>
+      <li>ยากต่อการปรับให้เข้ากับอุปกรณ์ต่างๆ</li>
+    </ul>
+    <p>ลองใช้ px เฉพาะจำนวนพอเพียง</p>
+  </body>
+</html>
